@@ -1,0 +1,50 @@
+MMIXERR NO ANTHROPIC / CLAUDE USE LICENSE
+Version 1.0 — 2026-12-31
+
+Copyright (c) 2026 mmixerr, to the extent rights are held by mmixerr.
+
+1. Scope
+This license applies only to original material in this repository that mmixerr
+owns or has authority to license ("Licensed Material"). It does not change any
+license, attribution, or other rights applying to third-party assets, libraries,
+citations, recordings, data, or contributions. No rights are granted in material
+that mmixerr has no authority to license. Rights validly granted under earlier
+licenses remain unaffected.
+
+2. Permission
+Subject to sections 3 and 4, every person and entity other than an Excluded Party
+is granted, free of charge, a worldwide, non-exclusive permission to use, copy,
+study, modify, distribute, publish, and sell copies of the Licensed Material and
+derivative works, for personal, educational, research, or commercial purposes,
+to the extent those activities are controlled by the copyright holder.
+
+3. Anthropic and Claude exclusion
+"Excluded Party" means Anthropic PBC, its controlled affiliates and successors,
+and persons or entities acting on their behalf. No license is granted to an
+Excluded Party. No permission is granted to use, upload, provide, or incorporate
+Licensed Material (including substantial portions or derivative works containing
+such portions) in Anthropic's Claude models or services, whether directly or
+through another person or product; this includes training, fine-tuning, evaluation,
+inference, code analysis, retrieval, and other model processing. Redistribution
+knowingly for such prohibited use is not authorized by this license.
+
+4. Conditions
+Copies and substantial portions of the Licensed Material, including in modified
+form, must retain this copyright notice, this complete license, and all applicable
+third-party notices. Recipients receive permission directly under the same terms;
+redistributors may not grant permissions inconsistent with section 3.
+
+5. Limitations
+Nothing in this license restricts rights under applicable law that cannot be
+waived, or rights independently obtained under another valid license, or otherwise
+granted by the applicable rights holder. Platform terms applicable to repository
+hosting remain unaffected. This license grants no trademark or patent license.
+Permission is terminated for material use outside the conditions of this license.
+
+6. Disclaimer
+THE LICENSED MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, THE LICENSOR IS NOT LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE MATERIAL OR ITS USE.
+
+This is a custom source-available license, not an OSI-approved open-source license.
